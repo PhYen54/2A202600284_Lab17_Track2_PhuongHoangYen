@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Environment Variables (QUAN TRỌNG: Không được nộp file này)
+.env
+
+# Data & Databases (Dữ liệu cục bộ)
+# Giữ lại folder data nhưng không nộp các file database nặng/nhạy cảm
+data/chroma/
+data/*.json
+dump.rdb
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
